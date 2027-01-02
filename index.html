@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>손종배 | Real Estate Consultant &amp; Columnist</title>
+  <meta name="description" content="부동산 투자·임대 자문 법인 이사, 부동산 PM/AM, 컨설턴트, 칼럼니스트, 시사평론가 손종배의 공식 프로필 페이지입니다." />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="손종배 | Real Estate Consultant &amp; Columnist" />
+  <meta property="og:description" content="부동산 투자·임대 자문 · 칼럼니스트 · 정책 활동 포트폴리오" />
+  <meta property="og:image" content="profile.jpg" />
+
+  <!-- Preconnect & Lightweight Fonts (Dynamic Subset) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <!-- Structured Data (Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "손종배",
+    "alternateName": "Jong Bae Son",
+    "jobTitle": ["부동산 투자·임대 자문 법인 이사", "부동산 컨설턴트", "부동산 칼럼니스트", "시사평론가"],
+    "url": "https://blog.naver.com/real_estate_777"
+  }
+  </script>
+
+  <style>
+    :root {
+      --obsidian: #0A0A0B;
+      --charcoal: #121214;
+      --charcoal-hover: #17171A;
+      --hairline: #262420;
+      --offwhite: #F2F0EB;
+      --warmgray: #A39E93;
+      --gold: #C9A96E;
+      --gold-light: #E2C992;
+      --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      --font-serif: "Noto Serif KR", Georgia, serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-sans);
+      background-color: var(--obsidian);
+      color: var(--offwhite);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: var(--font-sans);
+      background-color: var(--obsidian);
+      color: var(--offwhite);
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(201, 169, 110, 0.085), transparent 38%),
+        radial-gradient(circle at 88% 18%, rgba(201, 169, 110, 0.045), transparent 34%);
+    }
+
+    ::selection {
+      background-color: rgba(201, 169, 110, 0.3);
+      color: var(--gold-light);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      background: none;
+      border: none;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    section[id], aside[id] {
+      scroll-margin-top: 5.5rem;
+    }
+
+    .font-serif { font-family: var(--font-serif); }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      width: 100%;
+      background-color: rgba(10, 10, 11, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(38, 36, 32, 0.8);
+    }
+
+    .header-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      height: 3.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--offwhite);
+      transition: color 0.2s ease;
+    }
+
+    .brand:hover .brand-name { color: var(--gold-light); }
+
+    .brand-divider {
+      display: none;
+      width: 1px;
+      height: 0.875rem;
+      background-color: var(--hairline);
+    }
+
+    .brand-sub {
+      display: none;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      color: rgba(201, 169, 110, 0.85);
+      text-transform: uppercase;
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .nav-link {
+      position: relative;
+      color: var(--warmgray);
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.is-active {
+      color: var(--offwhite);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -0.35rem;
+      height: 1px;
+      background-color: var(--gold);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link.is-active::after { transform: scaleX(1); }
+
+    .progress-track {
+      width: 100%;
+      height: 1.5px;
+      background-color: transparent;
+    }
+
+    #scroll-progress {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, rgba(201, 169, 110, 0.6), var(--gold), var(--gold-light));
+      transition: width 75ms linear;
+    }
+
+    /* Main Layout */
+    .main-wrap {
+      flex: 1;
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    .layout-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    /* Left Profile Card */
+    .profile-card {
+      background-color: var(--charcoal);
+      border-radius: 1rem;
+      overflow: hidden;
+      border: 1px solid var(--hairline);
+      box-shadow: 0 28px 64px -28px rgba(0, 0, 0, 0.95);
+    }
+
+    .photo-pad { padding: 1rem 1rem 0; }
+
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      border: 1px solid rgba(201, 169, 110, 0.25);
+      background-color: #0E0E10;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .photo-fade {
+      pointer-events: none;
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 5rem;
+      background: linear-gradient(to top, rgba(10, 10, 11, 0.7), transparent);
+    }
+
+    .fallback-box {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    .photo-fallback-bg {
+      background: linear-gradient(135deg, #171614, #101012, #0A0A0B);
+    }
+
+    .monogram-circle {
+      width: 6rem;
+      height: 6rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(201, 169, 110, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      background-color: rgba(201, 169, 110, 0.04);
+      box-shadow: 0 0 40px rgba(201, 169, 110, 0.12);
+    }
+
+    .monogram-text {
+      font-family: var(--font-serif);
+      font-size: 1.875rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--gold-light);
+      padding-left: 0.25rem;
+    }
+
+    .profile-body { padding: 1.5rem; }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .profile-name {
+      font-family: var(--font-serif);
+      font-size: 1.875rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--offwhite);
+      margin-bottom: 1.25rem;
+    }
+
+    .gold-rule {
+      height: 1px;
+      width: 2.5rem;
+      background: linear-gradient(90deg, var(--gold), rgba(201, 169, 110, 0.2));
+      margin-bottom: 1.25rem;
+    }
+
+    .roles-list {
+      list-style: none;
+      font-size: 14px;
+      color: rgba(242, 240, 235, 0.9);
+      line-height: 1.375;
+    }
+
+    .roles-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.625rem 0;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .roles-list li:first-child { border-top: none; }
+    .roles-list li:last-child { padding-bottom: 0; }
+
+    .role-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background-color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* Right Column Sections */
+    .content-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5rem;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+
+    .highlight-card {
+      background-color: var(--charcoal);
+      border: 1px solid var(--hairline);
+      border-radius: 0.75rem;
+      padding: 1rem;
+    }
+
+    .highlight-value {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: -0.025em;
+    }
+
+    .highlight-label {
+      font-size: 12px;
+      color: var(--warmgray);
+      margin-top: 0.25rem;
+      line-height: 1.375;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--hairline);
+      padding-bottom: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--offwhite);
+      letter-spacing: -0.025em;
+    }
+
+    .section-tag {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      color: rgba(201, 169, 110, 0.8);
+      text-transform: uppercase;
+    }
+
+    .stack-4 { display: flex; flex-direction: column; gap: 1rem; }
+    .stack-3 { display: flex; flex-direction: column; gap: 0.75rem; }
+
+    /* Luxury Card */
+    .luxury-card {
+      position: relative;
+      display: block;
+      background-color: var(--charcoal);
+      border: 1px solid var(--hairline);
+      border-radius: 0.75rem;
+      overflow: hidden;
+      transition: background-color 0.25s ease,
+                  border-color 0.25s ease,
+                  transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.25s ease;
+    }
+
+    .luxury-card.rounded-2xl { border-radius: 1rem; }
+
+    .luxury-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201, 169, 110, 0.45), transparent);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .luxury-card:hover {
+      background-color: var(--charcoal-hover);
+      border-color: rgba(201, 169, 110, 0.72);
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -20px rgba(0, 0, 0, 0.88),
+                  0 0 0 1px rgba(201, 169, 110, 0.14);
+    }
+
+    .luxury-card:hover::before { opacity: 1; }
+
+    .luxury-card:hover .card-title { color: var(--gold-light); }
+    .luxury-card:hover .cover-img { transform: scale(1.03); }
+
+    .arrow-icon {
+      width: 1rem;
+      height: 1rem;
+      color: var(--gold);
+      flex-shrink: 0;
+      margin-top: 0.25rem;
+      transition: transform 0.25s ease, color 0.25s ease;
+    }
+
+    .arrow-icon-lg {
+      width: 1.25rem;
+      height: 1.25rem;
+      margin-top: 0.25rem;
+    }
+
+    .luxury-card:hover .arrow-icon {
+      transform: translate(3px, -3px);
+      color: var(--gold-light);
+    }
+
+    /* Channel Cards */
+    .blog-cover-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: #0E0E10;
+      overflow: hidden;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.5s ease;
+    }
+
+    .editorial-fallback-bg {
+      background: linear-gradient(135deg, #191713, #121214, #0A0A0B);
+    }
+
+    .fallback-line {
+      width: 2.5rem;
+      height: 1px;
+      background-color: rgba(201, 169, 110, 0.7);
+      margin-bottom: 0.75rem;
+    }
+
+    .fallback-line-sm {
+      width: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .channel-body {
+      padding: 1.25rem;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .channel-kicker {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 0.375rem;
+    }
+
+    .card-title-lg {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--offwhite);
+      line-height: 1.375;
+      transition: color 0.2s ease;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: var(--warmgray);
+      margin-top: 0.25rem;
+      line-height: 1.6;
+    }
+
+    .naver-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .naver-thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: #0E0E10;
+      overflow: hidden;
+      border-bottom: 1px solid var(--hairline);
+      flex-shrink: 0;
+    }
+
+    .naver-body {
+      flex: 1;
+      padding: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    /* Article Cards */
+    .article-card {
+      padding: 1.25rem;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .media-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.025em;
+      color: var(--gold-light);
+      background-color: rgba(201, 169, 110, 0.1);
+      border: 1px solid rgba(201, 169, 110, 0.25);
+      padding: 0.125rem 0.625rem;
+      border-radius: 0.375rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--offwhite);
+      line-height: 1.375;
+      transition: color 0.2s ease;
+    }
+
+    /* Gallery */
+    .gallery-wrap { margin-top: 1.25rem; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+
+    .gallery-tile {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      background-color: var(--charcoal);
+      border: 1px solid var(--hairline);
+      cursor: pointer;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.25s ease,
+                  box-shadow 0.25s ease;
+    }
+
+    .gallery-tile:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      box-shadow: 0 16px 32px -18px rgba(0, 0, 0, 0.9);
+    }
+
+    .gallery-tile:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .gallery-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .gallery-tile:hover img { transform: scale(1.04); }
+
+    .gallery-fallback {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      border: 1px dashed var(--hairline);
+      background-color: #101012;
+      padding: 0 0.75rem;
+      text-align: center;
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: rgba(163, 158, 147, 0.8);
+    }
+
+    /* Footer */
+    .site-footer {
+      width: 100%;
+      border-top: 1px solid var(--hairline);
+      background-color: rgba(10, 10, 11, 0.9);
+      margin-top: 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .copyright {
+      font-size: 13px;
+      color: var(--warmgray);
+      letter-spacing: 0.025em;
+    }
+
+    .back-top {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      color: rgba(201, 169, 110, 0.8);
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+    }
+
+    .back-top:hover { color: var(--gold-light); }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(0, 0, 0, 0.92);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      padding: 1rem;
+    }
+
+    .lightbox.is-open { display: flex; }
+
+    .lightbox-panel {
+      position: relative;
+      width: 100%;
+      max-width: 56rem;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.9);
+      border: 1px solid rgba(201, 169, 110, 0.3);
+      background-color: var(--charcoal);
+    }
+
+    .lightbox-topbar {
+      position: absolute;
+      inset: 0 0 auto 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 1rem;
+      background: linear-gradient(to bottom, rgba(10, 10, 11, 0.9), transparent);
+      pointer-events: none;
+    }
+
+    .lightbox-counter {
+      pointer-events: auto;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      color: var(--gold-light);
+      background-color: rgba(10, 10, 11, 0.8);
+      border: 1px solid rgba(201, 169, 110, 0.25);
+      border-radius: 9999px;
+      padding: 0.25rem 0.75rem;
+    }
+
+    .icon-btn {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      background-color: rgba(10, 10, 11, 0.85);
+      color: var(--offwhite);
+      border: 1px solid var(--hairline);
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--gold);
+      background-color: var(--gold);
+      color: var(--obsidian);
+    }
+
+    .close-btn { width: 2.25rem; height: 2.25rem; }
+
+    .nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+      width: 2.5rem;
+      height: 2.5rem;
+    }
+
+    .nav-btn-prev { left: 0.75rem; }
+    .nav-btn-next { right: 0.75rem; }
+
+    .lightbox-stage {
+      width: 100%;
+      background-color: var(--obsidian);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+      max-height: 82vh;
+      overflow: hidden;
+    }
+
+    #lightbox-img {
+      width: 100%;
+      height: auto;
+      max-height: 82vh;
+      object-fit: contain;
+    }
+
+    .lightbox-fallback {
+      display: none;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #171614, #0A0A0B);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .lightbox-fallback-name {
+      font-size: 14px;
+      color: rgba(201, 169, 110, 0.8);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.025em;
+    }
+
+    .hidden-sm-inline { display: none; }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .header-inner { height: 4rem; padding: 0 1.5rem; }
+      .brand-name { font-size: 17px; }
+      .brand-divider, .brand-sub, .hidden-sm-inline { display: inline-block; }
+      .nav-list { gap: 1.75rem; font-size: 14px; }
+      .main-wrap { padding: 3rem 1.5rem; }
+      .photo-pad { padding: 1.25rem 1.25rem 0; }
+      .profile-body { padding: 1.75rem; }
+      .profile-name { font-size: 34px; }
+      .roles-list { font-size: 15px; }
+      .content-col { gap: 3rem; }
+      .highlights-grid { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      .highlight-card { padding: 1.25rem; }
+      .highlight-value { font-size: 1.5rem; }
+      .section-title { font-size: 1.5rem; }
+      .blog-cover-wrap { aspect-ratio: 2 / 1; }
+      .channel-body, .naver-body { padding: 1.5rem; }
+      .card-title-lg { font-size: 18px; }
+      .card-desc { font-size: 14px; }
+      .card-title { font-size: 16px; }
+      .naver-card { flex-direction: row; align-items: stretch; }
+      .naver-thumb-wrap {
+        width: 44%;
+        aspect-ratio: auto;
+        min-height: 156px;
+        border-bottom: none;
+        border-right: 1px solid var(--hairline);
+      }
+      .gallery-grid { gap: 1rem; }
+      .footer-inner { padding: 1.5rem; flex-direction: row; }
+      .lightbox { padding: 1.5rem; }
+    }
+
+    @media (min-width: 1024px) {
+      .header-inner, .main-wrap, .footer-inner { padding-left: 2rem; padding-right: 2rem; }
+      .main-wrap { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+      .layout-grid {
+        grid-template-columns: repeat(12, 1fr);
+        gap: 3rem;
+      }
+      .sticky-sidebar {
+        grid-column: span 5 / span 5;
+        position: sticky;
+        top: 5.5rem;
+      }
+      .content-col {
+        grid-column: span 7 / span 7;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+      .luxury-card:hover, .gallery-tile:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Sticky Top Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">손종배</span>
+        <span class="brand-divider"></span>
+        <span class="brand-sub">Advisory &amp; Column</span>
+      </a>
+
+      <nav aria-label="주요 섹션 이동" class="nav-list">
+        <a href="#section-profile" class="nav-link is-active" data-nav="section-profile">프로필</a>
+        <a href="#section-channels" class="nav-link" data-nav="section-channels">채널</a>
+        <a href="#section-columns" class="nav-link" data-nav="section-columns">칼럼</a>
+        <a href="#section-policy" class="nav-link" data-nav="section-policy">정책</a>
+      </nav>
+    </div>
+
+    <div class="progress-track">
+      <div id="scroll-progress"></div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main id="top" class="main-wrap">
+    <div class="layout-grid">
+
+      <!-- Left Sticky Sidebar: Hero / Profile Intro -->
+      <aside id="section-profile" class="sticky-sidebar">
+        <section class="profile-card">
+          <div class="photo-pad">
+            <div class="photo-frame">
+              <img
+                src="profile.jpg"
+                alt="손종배 프로필 사진"
+                fetchpriority="high"
+                decoding="async"
+                onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='flex';"
+              />
+              <div id="photo-fallback" class="fallback-box photo-fallback-bg">
+                <div class="monogram-circle">
+                  <span class="monogram-text">SJB</span>
+                </div>
+                <p style="font-size:11px; letter-spacing:0.26em; color:var(--warmgray); text-transform:uppercase;">Private Advisory</p>
+              </div>
+              <div class="photo-fade"></div>
+            </div>
+          </div>
+
+          <div class="profile-body">
+            <p class="eyebrow">Real Estate Consultant &amp; Columnist</p>
+            <h1 class="profile-name">손종배</h1>
+            <div class="gold-rule"></div>
+
+            <ul class="roles-list">
+              <li><span class="role-dot"></span><span>부동산 투자·임대 자문 법인 이사</span></li>
+              <li><span class="role-dot"></span><span>부동산 PM / AM</span></li>
+              <li><span class="role-dot"></span><span>부동산 컨설턴트</span></li>
+              <li><span class="role-dot"></span><span>부동산 칼럼니스트</span></li>
+              <li><span class="role-dot"></span><span>시사평론가</span></li>
+            </ul>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Right Main Content -->
+      <div class="content-col">
+
+        <!-- Executive Summary / Key Highlights Strip -->
+        <section aria-label="주요 이력 요약" class="highlights-grid">
+          <div class="highlight-card">
+            <p class="highlight-value tabular-nums">2017~</p>
+            <p class="highlight-label">부동산 투자·임대<br class="hidden-sm-inline" /> 자문 법인 이사</p>
+          </div>
+          <div class="highlight-card">
+            <p class="highlight-value tabular-nums">100편+</p>
+            <p class="highlight-label">칼럼 기고<br class="hidden-sm-inline" /> 시사평론가·칼럼니스트</p>
+          </div>
+          <div class="highlight-card">
+            <p class="highlight-value tabular-nums">정책위원</p>
+            <p class="highlight-label">국민의힘 부동산·주거<br class="hidden-sm-inline" /> 분과 정책위원</p>
+          </div>
+        </section>
+
+        <!-- Primary Links Section -->
+        <section id="section-channels" aria-labelledby="heading-primary">
+          <div class="section-head">
+            <h2 id="heading-primary" class="section-title">주요 채널</h2>
+            <span class="section-tag">Channels</span>
+          </div>
+
+          <div class="stack-4">
+            <!-- Featured Blog Card -->
+            <a
+              href="https://blog.naver.com/real_estate_777"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="luxury-card rounded-2xl"
+            >
+              <div class="blog-cover-wrap">
+                <img
+                  src="blog_cover.jpg"
+                  alt="현실직시의 부동산 블로그"
+                  loading="lazy"
+                  decoding="async"
+                  class="cover-img"
+                  onerror="this.style.display='none'; document.getElementById('blog-fallback').style.display='flex';"
+                />
+                <div id="blog-fallback" class="fallback-box editorial-fallback-bg">
+                  <div class="fallback-line"></div>
+                  <p class="font-serif" style="font-size:20px; font-weight:700; color:var(--offwhite); letter-spacing:-0.025em;">
+                    현실직시의 부동산 블로그
+                  </p>
+                  <p style="font-size:11px; letter-spacing:0.22em; color:var(--gold-light); text-transform:uppercase; margin-top:0.5rem;">
+                    Real Estate Insight &amp; Analysis
+                  </p>
+                </div>
+              </div>
+
+              <div class="channel-body">
+                <div style="min-width:0;">
+                  <span class="channel-kicker">Naver Blog · Featured</span>
+                  <h3 class="card-title card-title-lg">현실직시의 부동산 투자 노트</h3>
+                  <p class="card-desc">네이버 블로그 · 시장 분석 및 입지·투자 인사이트</p>
+                </div>
+                <svg class="arrow-icon arrow-icon-lg" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
+                </svg>
+              </div>
+            </a>
+
+            <!-- Compact Horizontal Preview Card: Naver Search -->
+            <a
+              href="https://search.naver.com/search.naver?where=nexearch&sm=tab_etc&mra=bjky&x_csa=%7B%22fromUi%22%3A%22kb%22%7D&pkid=1&os=40363906&qvt=0&query=%EC%86%90%EC%A2%85%EB%B0%B0%20%ED%94%84%EB%A1%9C%ED%95%84"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="luxury-card rounded-2xl naver-card"
+            >
+              <div class="naver-thumb-wrap">
+                <img
+                  src="naver_search_cover.jpg"
+                  alt="손종배 : 네이버 검색"
+                  loading="lazy"
+                  decoding="async"
+                  class="cover-img"
+                  onerror="this.style.display='none'; document.getElementById('naver-search-fallback').style.display='flex';"
+                />
+                <div id="naver-search-fallback" class="fallback-box editorial-fallback-bg">
+                  <div class="fallback-line fallback-line-sm"></div>
+                  <p class="font-serif" style="font-size:16px; font-weight:700; color:var(--offwhite); letter-spacing:-0.025em;">
+                    손종배 인물정보
+                  </p>
+                  <p style="font-size:10px; letter-spacing:0.2em; color:var(--gold-light); text-transform:uppercase; margin-top:0.25rem;">
+                    Naver Search
+                  </p>
+                </div>
+              </div>
+
+              <div class="naver-body">
+                <div style="min-width:0;">
+                  <span class="channel-kicker">Search Profile</span>
+                  <h3 class="card-title card-title-lg">손종배 : 네이버 검색</h3>
+                  <p class="card-desc">인물정보 · 주요 경력 및 언론 활동 바로가기</p>
+                </div>
+                <svg class="arrow-icon arrow-icon-lg" style="margin-top:0;" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
+                </svg>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- Real Estate Columnist Activity Section (Static HTML for instant paint) -->
+        <section id="section-columns" aria-labelledby="heading-columns">
+          <div class="section-head">
+            <h2 id="heading-columns" class="section-title">부동산 칼럼니스트 활동</h2>
+            <span class="section-tag">Columns</span>
+          </div>
+
+          <div class="stack-3">
+            <a href="https://www.gukjenews.com/news/articleList.html?sc_area=A&view_type=sm&sc_word=손종배" target="_blank" rel="noopener noreferrer" class="luxury-card article-card">
+              <div style="min-width:0;">
+                <span class="media-badge">국제뉴스</span>
+                <h3 class="card-title">부동산 칼럼 100편 이상 기고</h3>
+              </div>
+              <svg class="arrow-icon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" /></svg>
+            </a>
+
+            <a href="https://www.gukjenews.com/news/articleView.html?idxno=3793821" target="_blank" rel="noopener noreferrer" class="luxury-card article-card">
+              <div style="min-width:0;">
+                <span class="media-badge">국제뉴스</span>
+                <h3 class="card-title">아파트 투자, 수익률보다 중요한 것은 자산의 집중과 시간</h3>
+              </div>
+              <svg class="arrow-icon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" /></svg>
+            </a>
+
+            <a href="https://www.dt.co.kr/article/12086127" target="_blank" rel="noopener noreferrer" class="luxury-card article-card">
+              <div style="min-width:0;">
+                <span class="media-badge">디지털타임스</span>
+                <h3 class="card-title">강남 30평대 아파트를 3억에 분양한다는 ‘궤변’</h3>
+              </div>
+              <svg class="arrow-icon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" /></svg>
+            </a>
+
+            <a href="https://www.kyungjeilbo.com/view/20261013155030925" target="_blank" rel="noopener noreferrer" class="luxury-card article-card">
+              <div style="min-width:0;">
+                <span class="media-badge">경제일보</span>
+                <h3 class="card-title">재개발·재건축을 왜 공급 정책의 중심에 놓아야 하는가</h3>
+              </div>
+              <svg class="arrow-icon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" /></svg>
+            </a>
+
+            <a href="https://www.nongmin.com/article/20260305500482" target="_blank" rel="noopener noreferrer" class="luxury-card article-card">
+              <div style="min-width:0;">
+                <span class="media-badge">농민신문</span>
+                <h3 class="card-title">건물을 믿는 사람과 땅을 읽는 사람</h3>
+              </div>
+              <svg class="arrow-icon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" /></svg>
+            </a>
+
+            <a href="https://www.ngonews.kr/news/articleView.html?idxno=240357" target="_blank" rel="noopener noreferrer" class="luxury-card article-card">
+              <div style="min-width:0;">
+                <span class="media-badge">한국 NGO 신문</span>
+                <h3 class="card-title">대한민국에서 토지는 누구의 것인가?</h3>
+              </div>
+              <svg class="arrow-icon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" /></svg>
+            </a>
+          </div>
+        </section>
+
+        <!-- Policy & External Activity Section -->
+        <section id="section-policy" aria-labelledby="heading-policy">
+          <div class="section-head">
+            <h2 id="heading-policy" class="section-title">정책 및 대외 활동</h2>
+            <span class="section-tag">Policy</span>
+          </div>
+
+          <div class="stack-3">
+            <a href="https://www.dt.co.kr/article/12096549" target="_blank" rel="noopener noreferrer" class="luxury-card article-card">
+              <div style="min-width:0;">
+                <span class="media-badge">국민의힘 청년정책기획단 부동산·주거 분과 위원</span>
+                <h3 class="card-title">장외투쟁 넘어 청년 속으로… 국힘, ‘1호 청년정책 패키지’ 발표</h3>
+              </div>
+              <svg class="arrow-icon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" /></svg>
+            </a>
+          </div>
+
+          <!-- Clean 2x2 Photo Gallery -->
+          <div class="gallery-wrap">
+            <div id="policy-gallery-container" class="gallery-grid">
+              <button type="button" data-gallery-index="0" aria-label="정책 활동 사진 크게 보기" class="gallery-tile">
+                <img src="policy_1.jpg" alt="정책 및 대외 활동 사진" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="gallery-fallback">policy_1.jpg</div>
+              </button>
+              <button type="button" data-gallery-index="1" aria-label="정책 활동 사진 크게 보기" class="gallery-tile">
+                <img src="policy_2.jpg" alt="정책 및 대외 활동 사진" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="gallery-fallback">policy_2.jpg</div>
+              </button>
+              <button type="button" data-gallery-index="2" aria-label="정책 활동 사진 크게 보기" class="gallery-tile">
+                <img src="policy_3.jpg" alt="정책 및 대외 활동 사진" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="gallery-fallback">policy_3.jpg</div>
+              </button>
+              <button type="button" data-gallery-index="3" aria-label="정책 활동 사진 크게 보기" class="gallery-tile">
+                <img src="policy_4.jpg" alt="정책 및 대외 활동 사진" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="gallery-fallback">policy_4.jpg</div>
+              </button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="copyright">&copy; 2026 손종배. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+    <div class="lightbox-panel">
+      <div class="lightbox-topbar">
+        <span id="lightbox-counter" class="lightbox-counter tabular-nums">1 / 4</span>
+        <button id="lightbox-close" type="button" aria-label="사진 닫기" class="icon-btn close-btn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <button id="lightbox-prev" type="button" aria-label="이전 사진" class="icon-btn nav-btn nav-btn-prev">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+
+      <button id="lightbox-next" type="button" aria-label="다음 사진" class="icon-btn nav-btn nav-btn-next">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="정책 및 대외 활동 사진" />
+        <div id="lightbox-fallback" class="lightbox-fallback">
+          <p id="lightbox-fallback-name" class="lightbox-fallback-name"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Interaction Script (Scroll Progress, Active Nav, Lightbox) -->
+  <script>
+    (() => {
+      const POLICY_GALLERY = ['policy_1.jpg', 'policy_2.jpg', 'policy_3.jpg', 'policy_4.jpg'];
+      let currentGalleryIndex = 0;
+
+      const progressBar = document.getElementById('scroll-progress');
+      const navLinks = Array.from(document.querySelectorAll('[data-nav]'));
+      const sections = navLinks.map((l) => document.getElementById(l.getAttribute('data-nav'))).filter(Boolean);
+
+      function updateProgress() {
+        if (!progressBar) return;
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        progressBar.style.width = `${progress}%`;
+      }
+
+      function setActiveNav(id) {
+        navLinks.forEach((link) => {
+          link.classList.toggle('is-active', link.getAttribute('data-nav') === id);
+        });
+      }
+
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      if ('IntersectionObserver' in window && sections.length > 0) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            const visible = entries
+              .filter((e) => e.isIntersecting)
+              .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+            if (visible.length > 0) setActiveNav(visible[0].target.id);
+          },
+          { rootMargin: '-20% 0px -55% 0px', threshold: [0.1, 0.35, 0.6] }
+        );
+        sections.forEach((sec) => observer.observe(sec));
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          const targetId = link.getAttribute('data-nav');
+          if (targetId) setActiveNav(targetId);
+        });
+      });
+
+      const modal = document.getElementById('lightbox-modal');
+      const img = document.getElementById('lightbox-img');
+      const fallback = document.getElementById('lightbox-fallback');
+      const fallbackName = document.getElementById('lightbox-fallback-name');
+      const counter = document.getElementById('lightbox-counter');
+
+      function updateLightboxImage() {
+        const src = POLICY_GALLERY[currentGalleryIndex];
+        if (!img || !fallback || !fallbackName || !src) return;
+        if (counter) counter.textContent = `${currentGalleryIndex + 1} / ${POLICY_GALLERY.length}`;
+        img.style.display = 'block';
+        fallback.style.display = 'none';
+        img.onerror = () => {
+          img.style.display = 'none';
+          fallbackName.textContent = src;
+          fallback.style.display = 'flex';
+        };
+        img.src = src;
+      }
+
+      function openLightbox(index) {
+        if (!modal) return;
+        currentGalleryIndex = (index + POLICY_GALLERY.length) % POLICY_GALLERY.length;
+        updateLightboxImage();
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        if (!modal) return;
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+
+      function showPrev() {
+        currentGalleryIndex = (currentGalleryIndex - 1 + POLICY_GALLERY.length) % POLICY_GALLERY.length;
+        updateLightboxImage();
+      }
+
+      function showNext() {
+        currentGalleryIndex = (currentGalleryIndex + 1) % POLICY_GALLERY.length;
+        updateLightboxImage();
+      }
+
+      document.querySelectorAll('[data-gallery-index]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-gallery-index'));
+          if (!Number.isNaN(idx)) openLightbox(idx);
+        });
+      });
+
+      document.getElementById('lightbox-close')?.addEventListener('click', closeLightbox);
+      document.getElementById('lightbox-prev')?.addEventListener('click', showPrev);
+      document.getElementById('lightbox-next')?.addEventListener('click', showNext);
+      modal?.addEventListener('click', (e) => {
+        if (e.target === modal) closeLightbox();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!modal || !modal.classList.contains('is-open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showPrev();
+        if (e.key === 'ArrowRight') showNext();
+      });
+    })();
+  </script>
+</body>
+</html>
